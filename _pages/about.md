@@ -39,6 +39,8 @@ social: true  # Includes email, phone, etc.
   <h2>组内新闻</h2>
   <div class="home-news-ticker" data-news-ticker>
     <ul class="home-bullet-list home-news-track">
+      <li><span class="home-news-date">2026.11.8</span><a href="https://theprimary.com/science/2026-11-02/analog-quantum-symmetry-codes" target="_blank" rel="noopener noreferrer">Primary News</a> 和 <a href="https://cua.mit.edu/news/analog-quantum-simulators" target="_blank" rel="noopener noreferrer">MIT–哈佛冷原子中心</a>先后报道了组内论文“Covariant Approximate Quantum Codes for Protected Analog Computation”。</li>
+      <li><span class="home-news-date">2026.11.4</span><a href="https://cua.mit.edu/news/one-broken-symmetry-opens-a-path-to-universal-quantum-control" target="_blank" rel="noopener noreferrer">MIT–哈佛冷原子中心</a>和 <a href="https://thequantuminsider.com/2026/11/04/one-broken-symmetry-opens-a-path-to-universal-quantum-control/" target="_blank" rel="noopener noreferrer">The Quantum Insider</a> 报道了组内论文“Universal Dynamics with Globally Controlled Analog Quantum Simulators”。该论文即将在 <em>Nature Physics</em> 发表。</li>
       <li><span class="home-news-date">2026.7.30</span>组内论文“Universal Dynamics with Globally Controlled Analog Quantum Simulators”被 Nature Physics 原则性接收。</li>
       <li><span class="home-news-date">2026.7.19</span>扈鸿业在“世界人工智能大会WAIC 2026”进行以“当人工智能遇到量子物理：一个AI时代的量子探索者”为题的演讲。</li>
       <li><span class="home-news-date">2026.7.8</span>课题组与哈佛大学合作发表近似量子纠错码新工作：“Covariant Approximate Quantum Codes for Protected Analog Computation”。</li>
