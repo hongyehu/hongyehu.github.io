@@ -109,6 +109,29 @@ hide_title: true
 
   <article class="member-card">
     <div class="member-photo-wrap">
+      <img src="{{ '/assets/img/ruiyang.jpg' | relative_url }}" alt="李睿阳" class="member-photo">
+    </div>
+    <div class="member-info">
+      <div class="member-role">Incoming PhD Student</div>
+      <h3>李睿阳</h3>
+      <div class="member-meta">
+        <span>博士研究生（2027年入学）</span>
+      </div>
+    </div>
+    <div class="member-section-stack" style="grid-column: 1 / -1;">
+      <div class="member-section">
+        <h4>个人简介</h4>
+        <p>兰州大学萃英学院2023级本科生，将于2027年加入中国科学院物理研究所攻读博士学位。</p>
+      </div>
+      <div class="member-section">
+        <h4>研究兴趣</h4>
+        <p>量子纠错、AI for Quantum。</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="member-card">
+    <div class="member-photo-wrap">
       <img src="{{ '/assets/img/tyy.jpg' | relative_url }}" alt="汤炀阳" class="member-photo" style="object-position: center 40%;">
     </div>
     <div class="member-info">
@@ -172,6 +195,29 @@ hide_title: true
       <div class="member-section">
         <h4>研究课题</h4>
         <p>量子学习理论。</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="member-card">
+    <div class="member-photo-wrap">
+      <img src="{{ '/assets/img/siyuan.jpg' | relative_url }}" alt="陈思源" class="member-photo">
+    </div>
+    <div class="member-info">
+      <div class="member-role">Visiting PhD Student</div>
+      <h3>陈思源</h3>
+      <div class="member-meta">
+        <span>访问联培博士生（2027年）</span>
+      </div>
+    </div>
+    <div class="member-section-stack" style="grid-column: 1 / -1;">
+      <div class="member-section">
+        <h4>个人简介</h4>
+        <p>2020至2024年就读于吉林大学唐敖庆理科实验班，现为中国科学技术大学2024级博士研究生，将于2027年赴中国科学院物理研究所访问联培。</p>
+      </div>
+      <div class="member-section">
+        <h4>研究兴趣</h4>
+        <p>量子学习理论、量子复杂度理论、量子算法和中性原子量子计算。希望探索量子计算优势的边界、应用和具体实现。</p>
       </div>
     </div>
   </article>
