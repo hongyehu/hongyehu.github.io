@@ -56,8 +56,6 @@ Here we will give you some tips on how to customize the website. One important t
     - [Name Format](#name-format)
     - [Important Notes](#important-notes)
   - [Google Scholar citation updates](#google-scholar-citation-updates)
-    - [Why is a PAT required?](#why-is-a-pat-required)
-    - [How to set up the PAT](#how-to-set-up-the-pat)
 
 <!--te-->
 
