@@ -1,5 +1,6 @@
 #!/usr/bin/env python
 
+import logging
 import os
 import sys
 import yaml
@@ -64,6 +65,8 @@ def get_scholar_citations() -> None:
 
     citation_data = {"metadata": {"last_updated": today}, "papers": {}}
 
+    logging.basicConfig(level=logging.WARNING)
+    scholarly.set_logger(True)
     scholarly.set_timeout(15)
     scholarly.set_retries(3)
     try:
