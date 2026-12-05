@@ -1,3 +1,4 @@
 nbconvert
 pyyaml
 scholarly
+bibtexparser>=1.4,<2  # scholarly imports the 1.x bibdatabase API

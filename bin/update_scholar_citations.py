@@ -3,6 +3,7 @@
 import os
 import sys
 import yaml
+import bibtexparser
 from datetime import datetime
 from scholarly import scholarly
 
@@ -42,6 +43,7 @@ def get_scholar_citations() -> None:
     today = datetime.now().strftime("%Y-%m-%d")
 
     # Check if the output file was already updated today
+    existing_data = {}
     if os.path.exists(OUTPUT_FILE):
         try:
             with open(OUTPUT_FILE, "r") as f:
@@ -66,7 +68,7 @@ def get_scholar_citations() -> None:
     scholarly.set_retries(3)
     try:
         author = scholarly.search_author_id(SCHOLAR_USER_ID)
-        author_data = scholarly.fill(author)
+        author_data = scholarly.fill(author, sections=["publications"])
     except Exception as e:
         print(
             f"Error fetching author data from Google Scholar for user ID '{SCHOLAR_USER_ID}': {e}. Please check your internet connection and Scholar user ID."
@@ -107,6 +109,17 @@ def get_scholar_citations() -> None:
             print(
                 f"Error processing publication '{pub.get('bib', {}).get('title', 'Unknown')}': {e}. This publication will be skipped."
             )
+
+    # A partial Scholar response must not clear badges on the homepage.
+    with open("_bibliography/papers.bib", encoding="utf-8") as bibliography:
+        selected_ids = {
+            f"{SCHOLAR_USER_ID}:{entry['google_scholar_id']}"
+            for entry in bibtexparser.load(bibliography).entries
+            if entry.get("selected") == "true" and entry.get("google_scholar_id")
+        }
+    missing = selected_ids.difference(citation_data["papers"])
+    if not citation_data["papers"] or missing:
+        sys.exit(f"Incomplete Google Scholar response. Missing selected paper IDs: {sorted(missing)}")
 
     # Compare new data with existing data
     if existing_data and existing_data.get("papers") == citation_data["papers"]:
