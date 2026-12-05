@@ -1,16 +1,20 @@
 metadata:
-  last_updated: '2026-08-26'
+  last_updated: '2026-12-05'
 papers:
   Hqf3jOUAAAAJ:0EnyYjriUFMC:
-    citations: 70
+    citations: 81
     title: Topological and symmetry-enriched random quantum critical points
     year: '2021'
+  Hqf3jOUAAAAJ:1sJd4Hv_s6UC:
+    citations: 0
+    title: Fast and accurate neural triage decoding of ultra-high-rate quantum LDPC codes
+    year: '2026'
   Hqf3jOUAAAAJ:2P1L_qKh6hAC:
     citations: 5
     title: Scalable and flexible classical shadow tomography with tensor networks (2022)
     year: Unknown Year
   Hqf3jOUAAAAJ:3fE2CSJIrl8C:
-    citations: 17
+    citations: 18
     title: Differentiable Programming of Isometric Tensor Networks
     year: '2022'
   Hqf3jOUAAAAJ:3s1wT3WcHBgC:
@@ -18,19 +22,19 @@ papers:
     title: 'Measuring d-wave superconductivity and beyond: efficient global control on optical lattices'
     year: '2025'
   Hqf3jOUAAAAJ:4DMP91E08xMC:
-    citations: 38
+    citations: 44
     title: Discovery of Optimal Quantum Error Correcting Codes via Reinforcement Learning
     year: '2025'
   Hqf3jOUAAAAJ:4JMBOYKVnBMC:
-    citations: 0
+    citations: 1
     title: Circumventing Traps in Analog Quantum Machine Learning Algorithms Through Co-Design
     year: '2024'
   Hqf3jOUAAAAJ:4OULZ7Gr8RgC:
-    citations: 7
+    citations: 14
     title: Ansatz-Free Learning of Lindbladian Dynamics In Situ
     year: '2026'
   Hqf3jOUAAAAJ:5nxA0vEk-isC:
-    citations: 50
+    citations: 57
     title: Neural ordinary differential equation and holographic quantum chromodynamics
     year: '2021'
   Hqf3jOUAAAAJ:8k81kl-MbHgC:
@@ -38,7 +42,7 @@ papers:
     title: Spin Glass and Replica Trick
     year: '2017'
   Hqf3jOUAAAAJ:9ZlFYXVOiuMC:
-    citations: 15
+    citations: 19
     title: Zero and Finite Temperature Quantum Simulations Powered by Quantum Magic
     year: '2024'
   Hqf3jOUAAAAJ:9yKSN-GCB0IC:
@@ -46,23 +50,27 @@ papers:
     title: Optimizing quantum adiabatic algorithm
     year: '2016'
   Hqf3jOUAAAAJ:BqipwSGYUEgC:
-    citations: 22
+    citations: 23
     title: Efficiently Measuring d-Wave Pairing and Beyond in Quantum Gas Microscopes
     year: '2025'
+  Hqf3jOUAAAAJ:CHSYGLWDkRkC:
+    citations: 0
+    title: Quantitative study of sustained focus in large language models via repetitive deterministic prediction tasks
+    year: '2026'
   Hqf3jOUAAAAJ:D03iK_w7-QYC:
     citations: 0
     title: Entanglement and information scrambling in long-range measurement-only circuits
     year: '2026'
   Hqf3jOUAAAAJ:EUQCXRtRnyEC:
-    citations: 4
+    citations: 10
     title: Fast and Parallel High-Rate STAR Architecture for Megaquop Quantum Simulation
     year: '2026'
   Hqf3jOUAAAAJ:HDshCWvjkbEC:
-    citations: 26
+    citations: 31
     title: Syncopated Dynamical Decoupling for Suppressing Crosstalk in Quantum Circuits
     year: '2025'
   Hqf3jOUAAAAJ:KlAtU1dfN6UC:
-    citations: 50
+    citations: 51
     title: 'Logical shadow tomography: Efficient estimation of error-mitigated observables'
     year: '2022'
   Hqf3jOUAAAAJ:M05iB0D1s5AC:
@@ -70,23 +78,23 @@ papers:
     title: Demonstration of robust and efficient quantum property learning with shallow shadows (2024)
     year: Unknown Year
   Hqf3jOUAAAAJ:NhqRSupF_l8C:
-    citations: 0
+    citations: 3
     title: Provably Efficient Self-Calibrating Quantum Fault Tolerance
     year: '2026'
   Hqf3jOUAAAAJ:O3NaXMp0MMsC:
-    citations: 4
+    citations: 5
     title: 'Derandomized shallow shadows: Efficient Pauli learning with bounded-depth circuits'
     year: '2024'
   Hqf3jOUAAAAJ:QIV2ME_5wuYC:
-    citations: 19
+    citations: 22
     title: Predicting Arbitrary State Properties from Single Hamiltonian Quench Dynamics
     year: '2024'
   Hqf3jOUAAAAJ:R3hNpaxXUhUC:
-    citations: 151
+    citations: 195
     title: Low-Overhead Transversal Fault Tolerance for Universal Quantum Computation
     year: '2025'
   Hqf3jOUAAAAJ:RHpTSmoSYBkC:
-    citations: 25
+    citations: 32
     title: Digital-analog quantum learning on rydberg atom arrays
     year: '2024'
   Hqf3jOUAAAAJ:W7OEmFMy1HYC:
@@ -94,7 +102,7 @@ papers:
     title: Spin excitation spectrum in strong disorder spin system using spectrum bifurcation renormalization group
     year: '2020'
   Hqf3jOUAAAAJ:YOwf2qJgpHMC:
-    citations: 103
+    citations: 113
     title: Scalable and Flexible Classical Shadow Tomography with Tensor Networks
     year: '2023'
   Hqf3jOUAAAAJ:YsMSGLbcyi4C:
@@ -110,11 +118,11 @@ papers:
     title: Efficient representation and learning of quantum many-body states
     year: '2022'
   Hqf3jOUAAAAJ:_kc_bZDykSQC:
-    citations: 58
+    citations: 63
     title: Interpretable Quantum Advantage in Neural Sequence Learning
     year: '2023'
   Hqf3jOUAAAAJ:_xSYboBqXhAC:
-    citations: 3
+    citations: 10
     title: Learning Arbitrary Lindbladians with Quantum Error Correction
     year: '2026'
   Hqf3jOUAAAAJ:a0OBvERweLwC:
@@ -122,15 +130,15 @@ papers:
     title: Model-agnostic cooling algorithms for strongly interacting fermions
     year: '2026'
   Hqf3jOUAAAAJ:abG-DnoFyZgC:
-    citations: 18
+    citations: 23
     title: Universal dynamics with globally controlled analog quantum simulators (2025)
     year: '2025'
   Hqf3jOUAAAAJ:aqlVkmm33-oC:
-    citations: 173
+    citations: 192
     title: Classical shadow tomography with locally scrambled quantum dynamics
     year: '2023'
   Hqf3jOUAAAAJ:b0M2c_1WBrUC:
-    citations: 0
+    citations: 2
     title: Covariant Approximate Quantum Codes for Protected Analog Computation
     year: '2026'
   Hqf3jOUAAAAJ:bFI3QPDXJZMC:
@@ -138,7 +146,7 @@ papers:
     title: Efficient simulation of strongly correlated fermions with dual-species Rydberg atom arrays
     year: '2026'
   Hqf3jOUAAAAJ:cFHS6HbyZ2cC:
-    citations: 1
+    citations: 2
     title: Entanglement and information scrambling in long-range measurement-only circuits
     year: '2026'
   Hqf3jOUAAAAJ:dfsIfKJdRG4C:
@@ -146,11 +154,11 @@ papers:
     title: 'TERRA: Tensor-network Error-mitigated Robust Randomized Algorithm'
     year: '2026'
   Hqf3jOUAAAAJ:e5wmG9Sq2KIC:
-    citations: 88
+    citations: 109
     title: Large-scale quantum reservoir learning with an analog quantum computer
     year: '2024'
   Hqf3jOUAAAAJ:eQOLeE2rZwMC:
-    citations: 10
+    citations: 9
     title: Resonant quantum search with monitor qubits
     year: '2020'
   Hqf3jOUAAAAJ:f2IySw72cVMC:
@@ -162,23 +170,23 @@ papers:
     title: 'Logical shadow tomography: Efficient estimation of error-mitigated observables,(2022)'
     year: Unknown Year
   Hqf3jOUAAAAJ:hFOr9nPyWt4C:
-    citations: 34
+    citations: 36
     title: High-order time-reversal symmetry breaking normal state
     year: '2024'
   Hqf3jOUAAAAJ:hqOjcs7Dif8C:
-    citations: 70
+    citations: 74
     title: Hamiltonian-Driven Shadow Tomography of Quantum States
     year: '2022'
   Hqf3jOUAAAAJ:iH-uZ7U-co4C:
-    citations: 12
+    citations: 16
     title: Efficient Measurement-Driven Eigenenergy Estimation with Classical Shadows
     year: '2026'
   Hqf3jOUAAAAJ:kNdYIx-mwKoC:
-    citations: 31
+    citations: 33
     title: 'RG-Flow: a hierarchical and explainable flow model based on renormalization group and sparse prior'
     year: '2022'
   Hqf3jOUAAAAJ:mB3voiENLucC:
-    citations: 82
+    citations: 103
     title: Demonstration of Robust and Efficient Quantum Property Learning with Shallow Shadows
     year: '2025'
   Hqf3jOUAAAAJ:mVmsd5A6BfQC:
@@ -202,7 +210,7 @@ papers:
     title: Quantum reservoir computing with rydberg atom arrays
     year: '2025'
   Hqf3jOUAAAAJ:vV6vV6tmYwMC:
-    citations: 48
+    citations: 68
     title: Ansatz-Free Hamiltonian Learning with Heisenberg-Limited Scaling
     year: '2025'
   Hqf3jOUAAAAJ:xtRiw3GOFMkC:
@@ -218,6 +226,6 @@ papers:
     title: Transversal Algorithmic Fault Tolerance for Low-Overhead Quantum Computing
     year: '2025'
   Hqf3jOUAAAAJ:zYLM7Y9cAGgC:
-    citations: 77
+    citations: 80
     title: Machine learning holographic mapping by neural network renormalization group
     year: '2020'
